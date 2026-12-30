@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Supermercado Ideal · Catu-BA</title>
 <meta name="description" content="Supermercado Ideal em Catu-BA. Unidades Pioneiro e Planalto, ofertas toda semana e encarte novo toda sexta.">
-<link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="icon" type="image/png" href="img/favicon.png?v=2">
+<link rel="apple-touch-icon" href="img/icone-180.png?v=2">
 <meta name="theme-color" content="#0731CA">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Supermercado Ideal">
 <meta property="og:title" content="Supermercado Ideal · Catu-BA">
 <meta property="og:description" content="Ofertas toda semana, encarte novo toda sexta. Unidades Pioneiro e Planalto.">
 <meta property="og:url" content="https://supermercadoideal.github.io/">
-<meta property="og:image" content="https://supermercadoideal.github.io/img/previa.jpg">
+<meta property="og:image" content="https://supermercadoideal.github.io/img/previa.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="pt_BR">
@@ -38,7 +38,6 @@ main{max-width:460px;margin:0 auto;padding:28px 18px 40px}
 @keyframes piscaVerde{0%,100%{box-shadow:0 0 0 0 rgba(23,178,106,.55);opacity:1}50%{box-shadow:0 0 0 7px rgba(23,178,106,0);opacity:.45}}
 h2{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#6B7499;margin:26px 4px 10px;font-weight:700}
 .oferta{margin-top:16px;border-radius:22px;padding:18px;color:#fff;background:linear-gradient(135deg,var(--lar),var(--lar2));position:relative;overflow:hidden}
-.oferta:after{content:"";position:absolute;right:-30px;top:-30px;width:130px;height:130px;background:url(img/carrinho.svg) center/contain no-repeat;opacity:.18;filter:brightness(0) invert(1)}
 .oferta b{display:block;font-size:1.35rem;font-weight:900;line-height:1.1}
 .oferta span{display:block;margin-top:6px;font-weight:500;opacity:.95}
 .conta{display:flex;gap:8px;margin-top:14px}
@@ -78,14 +77,14 @@ h2{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#6B7499;
 .aviso-btns{display:flex;gap:8px;margin-top:12px}
 .aviso-btns a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:.85rem;padding:9px 6px;border-radius:99px;background:#fff;color:var(--azul)}
 .aviso-btns a+a{background:linear-gradient(135deg,var(--lar),var(--lar2));color:#fff}
-.logo-anim{position:relative;width:100%;max-width:300px;margin:0 auto;aspect-ratio:473/157}
+.logo-anim{position:relative;width:100%;max-width:300px;margin:0 auto;aspect-ratio:3930/1222}
 .logo-anim img{position:absolute;inset:0;width:100%;height:100%}
-.logo-carro{clip-path:inset(0 53% 0 0);animation:carroPara .55s cubic-bezier(.15,.85,.3,1.25) 1.15s both}
-.logo-super{clip-path:inset(0 0 44.6% 47%);animation:limpa .5s cubic-bezier(.6,0,.2,1) 1.55s both}
-.logo-ideal{clip-path:inset(65% 0 0 47%);transform-origin:70% 85%;animation:pula .55s cubic-bezier(.2,.9,.3,1.4) 1.85s both}
-.logo-ponto{clip-path:inset(54.5% 40% 34.5% 55.2%);animation:pingo .6s cubic-bezier(.3,1.6,.5,1) 2.25s both}
+.logo-carro{animation:carroPara .55s cubic-bezier(.15,.85,.3,1.25) 1.15s both}
+.logo-super{animation:limpa .5s cubic-bezier(.6,0,.2,1) 1.55s both}
+.logo-ideal{transform-origin:70% 85%;animation:pula .55s cubic-bezier(.2,.9,.3,1.4) 1.85s both}
+.logo-ponto{animation:pingo .6s cubic-bezier(.3,1.6,.5,1) 2.25s both}
 @keyframes carroPara{0%{transform:translateX(-60px);opacity:0}100%{transform:none;opacity:1}}
-@keyframes limpa{0%{clip-path:inset(0 100% 44.6% 47%)}100%{clip-path:inset(0 0 44.6% 47%)}}
+@keyframes limpa{0%{clip-path:inset(0 100% 0 47%)}100%{clip-path:inset(0 0 0 47%)}}
 @keyframes pula{0%{transform:scale(.4) translateY(30%);opacity:0}100%{transform:none;opacity:1}}
 @keyframes pingo{0%{transform:translateY(-70px);opacity:0}100%{transform:none;opacity:1}}
 @keyframes aparece{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -169,11 +168,11 @@ footer{text-align:center;font-size:.78rem;color:#8A92B2;margin-top:26px}
 </head>
 <body>
 <div class="passagem" id="passagem" aria-hidden="true">
-  <div class="grande"><span class="vento v1"></span><span class="vento v2"></span><span class="vento v3"></span><img src="img/carrinho.svg" alt=""></div>
+  <div class="grande"><span class="vento v1"></span><span class="vento v2"></span><span class="vento v3"></span><img src="img/carrinho.svg?v=2" alt=""></div>
 </div>
 <main>
   <section class="topo">
-    <div class="logo-anim" role="img" aria-label="Supermercado Ideal"><img class="logo-carro" src="img/logo.png" alt=""><img class="logo-super" src="img/logo.png" alt=""><img class="logo-ideal" src="img/logo.png" alt=""><img class="logo-ponto" src="img/logo.png" alt=""></div>
+    <div class="logo-anim" role="img" aria-label="Supermercado Ideal"><img class="logo-carro" src="img/logo-carro.svg" alt=""><img class="logo-super" src="img/logo-super.svg" alt=""><img class="logo-ideal" src="img/logo-ideal.svg" alt=""><img class="logo-ponto" src="img/logo-ponto.svg" alt=""></div>
     <p>O supermercado Ideal para seu dia a dia · Catu-BA</p>
     <div class="status" id="status"><i></i><span>…</span></div>
   </section>
